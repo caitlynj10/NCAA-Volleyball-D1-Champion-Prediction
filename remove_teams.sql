@@ -1,0 +1,1 @@
+--Remove teams that haven't appeared in all 5 seasons
