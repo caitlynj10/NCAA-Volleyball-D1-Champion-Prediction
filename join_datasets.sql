@@ -5,6 +5,9 @@ SELECT * FROM '2022 RS Data'
 UNION 
 SELECT * FROM '2023 RS Data';
 
+DROP TABLE '2024 Season Data'
+
+
 
 
 
